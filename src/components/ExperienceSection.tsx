@@ -15,20 +15,20 @@ const ExperienceSection = () => {
   ],
   technologies: ["PL/SQL", "C++", "Java", "Spring Boot", "GitLab", "Oracle SQL"]
   },{
-    title: " Founder & Automation Architect ",
-    company: "Stomai",
-    location: "Remote",
-    duration: "2025 - Present",
-    description: ["Created automated testing frameworks and CI/CD pipelines", "Developed process automation tools and scripts", 
-                  "Created AI agents and automation systems for various clients", "Streamlined deployment processes and infrastructure"],
-    technologies: ["N8N", "RAG", "Docker", "AWS", "MCP Server","Vector DB"]
-  },{
     title: "Software Developer I",
     company: "UST",
     location: "Trivandrum,India",
     duration: "2026/02 - 2026/05",
     description: ["Designed and implemented scalable backend architectures", "Developed RESTful APIs and microservices", "Optimized application performance and security"],
     technologies: ["Java", "Spring Boot", "PostgreSQL", "Docker", "Node.js", "Git", "Microservices"]
+  },{
+    title: " Founder & Automation Architect ",
+    company: "Stom.ai",
+    location: "Coimbatore,India",
+    duration: "2025 - Present",
+    description: ["Created automated testing frameworks and CI/CD pipelines", "Developed process automation tools and scripts", 
+                  "Created AI agents and automation systems for various clients", "Streamlined deployment processes and infrastructure"],
+    technologies: ["N8N", "RAG", "Docker", "AWS", "MCP Server","Vector DB"]
   },{
     title: "FullStack Developer",
     company: "College",
