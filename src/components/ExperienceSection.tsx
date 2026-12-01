@@ -3,14 +3,27 @@ import { Card, CardContent } from "@/components/ui/card";
 import { AnimatedSection } from "@/hooks/useScrollAnimation";
 const ExperienceSection = () => {
   const experiences = [{
+    title: "Software Developer II",
+    company: "TCS",
+    location: "Bengaluru, India",
+    duration: "2026/08 - Present",
+    description: [
+    "Developing and maintaining enterprise-level applications using PL/SQL, C++, Java, and Spring Boot",
+    "Working on database development, SQL queries, stored procedures, and legacy application maintenance",
+    "Collaborating on backend development, debugging, and application enhancements",
+    "Using GitLab for version control, source code management, and collaborative development"
+  ],
+  technologies: ["PL/SQL", "C++", "Java", "Spring Boot", "GitLab", "Oracle SQL"]
+  },{
     title: " Founder & Automation Architect ",
     company: "Stomai",
     location: "Remote",
     duration: "2025 - Present",
-    description: ["Created automated testing frameworks and CI/CD pipelines", "Developed process automation tools and scripts", "Created AI agents and automation systems for various clients", "Streamlined deployment processes and infrastructure"],
+    description: ["Created automated testing frameworks and CI/CD pipelines", "Developed process automation tools and scripts", 
+                  "Created AI agents and automation systems for various clients", "Streamlined deployment processes and infrastructure"],
     technologies: ["N8N", "RAG", "Docker", "AWS", "MCP Server","Vector DB"]
   },{
-    title: "Software Developer1",
+    title: "Software Developer I",
     company: "UST",
     location: "Trivandrum,India",
     duration: "2026/02 - 2026/05",
